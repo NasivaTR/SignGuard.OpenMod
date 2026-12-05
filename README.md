@@ -1,19 +1,19 @@
-# 🪧 SignGuard.OpenMod
+# SignGuard.OpenMod
 
 **Log every sign edit and block banned words, links and IP addresses, even when disguised.**
 
 ![OpenMod](https://img.shields.io/badge/OpenMod-3.8%2B-7c3aed?style=for-the-badge) [![NuGet](https://img.shields.io/nuget/v/SignGuard.OpenMod?style=for-the-badge&color=16a34a)](https://www.nuget.org/packages/SignGuard.OpenMod) [![License](https://img.shields.io/badge/License-MIT-64748b?style=for-the-badge)](https://github.com/NasivaTR/SignGuard.OpenMod/blob/main/LICENSE)
 
-[**⬇️ Download**](https://github.com/NasivaTR/SignGuard.OpenMod/releases/latest) · [RocketMod version](https://github.com/NasivaTR/SignGuard)
+[**Download**](https://github.com/NasivaTR/SignGuard.OpenMod/releases/latest) · [RocketMod version](https://github.com/NasivaTR/SignGuard)
 
-## ✨ Features
+## Features
 
 - Catches spaced letters, leetspeak, colour tags, zero-width and look-alike characters.
 - `Censor`, `Block` or `Clear`, with whitelist and custom regex rules.
 - JSON audit log, Discord webhook, `/signtp` and `/signedit` for staff.
 - Optional punishment command after repeated violations.
 
-## ⚡ Setup
+## Setup
 
 ```text
 openmod install SignGuard.OpenMod
@@ -22,7 +22,7 @@ openmod reload
 
 Settings are created in `OpenMod/plugins/SignGuard.OpenMod/`. Manual install: put the DLL files from [Releases](https://github.com/NasivaTR/SignGuard.OpenMod/releases/latest) into `OpenMod/plugins/`.
 
-## 🎮 Commands
+## Commands
 
 | Command | Permission | What it does |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Permission example:
 - SignGuard.OpenMod:commands.signtp
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 `config.yaml`
 
@@ -115,7 +115,7 @@ leetMap:
 ignoredSigns: []
 ```
 
-## 💬 Translations
+## Translations
 
 `translations.yaml`
 
@@ -151,11 +151,11 @@ commands:
     success: "<color=#4ade80><b>[SignGuard]</b></color> <color=#e2e8f0>Updated sign</color> <color=#facc15><b>#{Id}</b></color><color=#e2e8f0>.</color>"
 ```
 
-## 📌 Good to Know
+## Good to Know
 
 - The latest 50 signs are kept for `/signtp`, also across restarts.
 
-## 🤝 Support & Contact
+## Support & Contact
 
 Discord: `nasiva` · [Report an issue](https://github.com/NasivaTR/SignGuard.OpenMod/issues)
 
