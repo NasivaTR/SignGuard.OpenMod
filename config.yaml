@@ -1,0 +1,57 @@
+# General
+debugMode: false
+enableWebhook: false
+webhookUrl: ""
+logToFile: true
+filterEnabled: true
+action: Censor
+blockLinks: true
+blockIpAddresses: true
+allowedDomains: []
+
+# Violations & punishment
+enablePunishment: false
+punishmentThreshold: 3
+punishmentCommand: ""
+resetViolationsOnPunishment: true
+
+# Chat alerts
+chatIconUrl: "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6e1.png"
+
+# Filter rules
+bannedWords:
+  - word: badword
+    mode: Word
+  - word: prefixword
+    mode: Prefix
+
+whitelist:
+  - safeword
+  - normal
+
+customRegex: []
+
+leetMap:
+  - from: "4"
+    to: "a"
+  - from: "@"
+    to: "a"
+  - from: "3"
+    to: "e"
+  - from: "1"
+    to: "i"
+  - from: "0"
+    to: "o"
+  - from: "5"
+    to: "s"
+  - from: "$"
+    to: "s"
+  - from: "7"
+    to: "t"
+  - from: "8"
+    to: "b"
+  - from: "9"
+    to: "g"
+
+# Sign item IDs or GUIDs to ignore completely
+ignoredSigns: []

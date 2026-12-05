@@ -1,0 +1,29 @@
+signs:
+  blocked: "<color=#ef4444><b>[SignGuard]</b></color> <color=#e2e8f0>Your sign edit was blocked. Blocked:</color> <color=#facc15><b>{Matched}</b></color>"
+  censored: "<color=#f59e0b><b>[SignGuard]</b></color> <color=#e2e8f0>Prohibited text was censored:</color> <color=#facc15><b>{Matched}</b></color>"
+  cleared: "<color=#ef4444><b>[SignGuard]</b></color> <color=#e2e8f0>Your sign text was cleared. Blocked:</color> <color=#facc15><b>{Matched}</b></color>"
+
+commands:
+  signguard:
+    usage: "<color=#38bdf8><b>[SignGuard]</b></color> <color=#e2e8f0>Usage: /signguard &lt;add|remove|list|test&gt; ...</color>"
+    add_usage: "<color=#38bdf8><b>[SignGuard]</b></color> <color=#e2e8f0>Usage: /signguard add &lt;word&gt; [word|prefix|contains]</color>"
+    invalid_mode: "<color=#ef4444><b>[SignGuard]</b></color> <color=#e2e8f0>Invalid match mode</color> <color=#facc15><b>{Mode}</b></color><color=#e2e8f0>. Use word, prefix, or contains.</color>"
+    add_success: "<color=#4ade80><b>[SignGuard]</b></color> <color=#e2e8f0>Added banned word</color> <color=#facc15><b>{Word}</b></color> <color=#94a3b8>({Mode})</color><color=#e2e8f0>.</color>"
+    add_updated: "<color=#4ade80><b>[SignGuard]</b></color> <color=#e2e8f0>Updated banned word</color> <color=#facc15><b>{Word}</b></color> <color=#94a3b8>({Mode})</color><color=#e2e8f0>.</color>"
+    remove_usage: "<color=#38bdf8><b>[SignGuard]</b></color> <color=#e2e8f0>Usage: /signguard remove &lt;word&gt;</color>"
+    remove_success: "<color=#4ade80><b>[SignGuard]</b></color> <color=#e2e8f0>Removed banned word</color> <color=#facc15><b>{Word}</b></color><color=#e2e8f0>.</color>"
+    remove_not_found: "<color=#f59e0b><b>[SignGuard]</b></color> <color=#e2e8f0>Banned word</color> <color=#facc15><b>{Word}</b></color> <color=#e2e8f0>was not found.</color>"
+    list_empty: "<color=#94a3b8><b>[SignGuard]</b></color> <color=#e2e8f0>No banned words configured. Whitelist: {WhitelistCount}, CustomRegex: {RegexCount}.</color>"
+    list_header: "<color=#38bdf8><b>[SignGuard]</b></color> <color=#e2e8f0>Banned words ({Count}) | Whitelist: {WhitelistCount} | CustomRegex: {RegexCount}:</color> <color=#facc15>{Words}</color>"
+    test_usage: "<color=#38bdf8><b>[SignGuard]</b></color> <color=#e2e8f0>Usage: /signguard test &lt;text&gt;</color>"
+    test_match: "<color=#ef4444><b>[SignGuard Test]</b></color> <color=#e2e8f0>MATCHED</color> <color=#facc15><b>{Rule}</b></color> <color=#94a3b8>[{RuleType}]</color> <color=#e2e8f0>| Normalized:</color> <color=#38bdf8>{Normalized}</color>"
+    test_clean: "<color=#4ade80><b>[SignGuard Test]</b></color> <color=#e2e8f0>CLEAN | Normalized:</color> <color=#38bdf8>{Normalized}</color>"
+  signtp:
+    usage: "<color=#38bdf8><b>[SignGuard]</b></color> <color=#e2e8f0>Usage: /signtp &lt;id&gt;</color>"
+    not_found: "<color=#ef4444><b>[SignGuard]</b></color> <color=#e2e8f0>No sign found for session ID</color> <color=#facc15><b>#{Id}</b></color><color=#e2e8f0>.</color>"
+    success: "<color=#4ade80><b>[SignGuard]</b></color> <color=#e2e8f0>Teleported to sign</color> <color=#facc15><b>#{Id}</b></color> <color=#94a3b8>({X:F1}, {Y:F1}, {Z:F1})</color><color=#e2e8f0>.</color>"
+  signedit:
+    usage: "<color=#38bdf8><b>[SignGuard]</b></color> <color=#e2e8f0>Usage: /signedit [#id] &lt;text&gt; (use \"\" to clear, \\n for newline)</color>"
+    no_target: "<color=#ef4444><b>[SignGuard]</b></color> <color=#e2e8f0>Look directly at a sign within 15m or specify a valid #id.</color>"
+    invalid_text: "<color=#ef4444><b>[SignGuard]</b></color> <color=#e2e8f0>Unturned rejected that text (exceeds 230 UTF-8 bytes, 8 newlines, or invalid rich text).</color>"
+    success: "<color=#4ade80><b>[SignGuard]</b></color> <color=#e2e8f0>Updated sign</color> <color=#facc15><b>#{Id}</b></color><color=#e2e8f0>.</color>"
