@@ -52,20 +52,28 @@ namespace SignGuard.OpenMod.Commands
 
                 if (m_SignGuardService.TryGetTrackedSign(sessionId, out TrackedSignInfo? info) && info != null)
                 {
-                    if (info.SignRef != null && info.SignRef.TryGetTarget(out InteractableSign? cachedSign) && cachedSign != null)
+                    // The game reuses barricade objects, so a cached sign counts only while it is still the same barricade.
+                    if (info.SignRef != null && info.SignRef.TryGetTarget(out InteractableSign? cachedSign) && cachedSign != null
+                        && BarricadeManager.FindBarricadeByRootTransform(cachedSign.transform)?.instanceID == info.InstanceId)
                     {
                         targetSign = cachedSign;
                     }
                     else
                     {
-                        Collider[] hits = Physics.OverlapSphere(new Vector3(info.X, info.Y, info.Z), 1.5f, RayMasks.BARRICADE);
-                        foreach (Collider col in hits)
+                        // Otherwise only a sign standing where the logged one stood, nearest first.
+                        var logged = new Vector3(info.X, info.Y, info.Z);
+                        float best = 0.25f;
+                        foreach (Collider col in Physics.OverlapSphere(logged, 1.5f, RayMasks.BARRICADE))
                         {
                             InteractableSign? found = col.GetComponentInParent<InteractableSign>();
-                            if (found != null)
+                            if (found == null)
+                                continue;
+
+                            float distance = (found.transform.position - logged).sqrMagnitude;
+                            if (distance <= best)
                             {
+                                best = distance;
                                 targetSign = found;
-                                break;
                             }
                         }
                     }

@@ -7,7 +7,7 @@
     <AssemblyName>SignGuard.OpenMod</AssemblyName>
     <RootNamespace>SignGuard.OpenMod</RootNamespace>
     <PackageId>SignGuard.OpenMod</PackageId>
-    <Version>1.0.2</Version>
+    <Version>1.0.3</Version>
     <Authors>Nasiva</Authors>
     <Description>Unturned OpenMod plugin for sign edit auditing, Discord webhook alerts, session /signtp teleportation, and character-trick resistant profanity filtering. Author: Nasiva | Discord: nasiva</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>

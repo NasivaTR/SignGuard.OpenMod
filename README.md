@@ -71,7 +71,7 @@ allowedDomains: []
 enablePunishment: false
 # Violations before punishment
 punishmentThreshold: 3
-# {player}, {steamid}, {count}
+# {player}, {steamid}, {count}. {player} becomes the Steam ID if the name could change the command; prefer {steamid}
 punishmentCommand: ""
 # Reset the counter afterwards
 resetViolationsOnPunishment: true

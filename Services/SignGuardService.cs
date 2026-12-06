@@ -294,10 +294,7 @@ namespace SignGuard.OpenMod.Services
             if (count < threshold)
                 return;
 
-            string commandLine = template!
-                .Replace("{player}", playerName)
-                .Replace("{steamid}", steamId)
-                .Replace("{count}", count.ToString());
+            string commandLine = PunishmentCommandBuilder.Build(template!, playerName, steamId, count);
 
             if (m_Configuration.GetValue("resetViolationsOnPunishment", true))
                 m_ViolationService.ResetViolations(steamId);
